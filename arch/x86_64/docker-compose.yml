@@ -1,0 +1,17 @@
+version: "3.8"
+services:
+  wastebin:
+    image: quxfoo/wastebin:3.9.0
+    container_name: wastebin
+    restart: unless-stopped
+    ports:
+      - "8088:8088"
+    volumes:
+      - ./data:/data
+    environment:
+      - WASTEBIN_DATABASE_PATH=/data/state.db
+    user: "10001:10001"
+x-app-meta:
+  web:
+    port: 8088
+    protocol: http

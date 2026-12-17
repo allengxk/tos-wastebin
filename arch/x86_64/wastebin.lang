@@ -1,0 +1,181 @@
+[zh-cn]
+name = "wastebin"
+auth = "Allen"
+descript = "极简粘贴板，用于分享代码和文本片段。"
+release_note = "1. Initial release."
+important = "Requires DockerEngine from the TOS App Center."
+
+[zh-hk]
+name = "wastebin"
+auth = "Allen"
+descript = "極簡粘貼板，用於分享代碼和文本片段。"
+release_note = "1. Initial release."
+important = "Requires DockerEngine from the TOS App Center."
+
+[en-us]
+name = "wastebin"
+auth = "Allen"
+descript = "A minimal pastebin for sharing code and text snippets."
+release_note = "1. Initial release."
+important = "Requires DockerEngine from the TOS App Center."
+
+[ko-kr]
+name = "wastebin"
+auth = "Allen"
+descript = "A minimal pastebin for sharing code and text snippets."
+release_note = "1. Initial release."
+important = "Requires DockerEngine from the TOS App Center."
+
+[ja-jp]
+name = "wastebin"
+auth = "Allen"
+descript = "A minimal pastebin for sharing code and text snippets."
+release_note = "1. Initial release."
+important = "Requires DockerEngine from the TOS App Center."
+
+[de-de]
+name = "wastebin"
+auth = "Allen"
+descript = "A minimal pastebin for sharing code and text snippets."
+release_note = "1. Initial release."
+important = "Requires DockerEngine from the TOS App Center."
+
+[fr-fr]
+name = "wastebin"
+auth = "Allen"
+descript = "A minimal pastebin for sharing code and text snippets."
+release_note = "1. Initial release."
+important = "Requires DockerEngine from the TOS App Center."
+
+[it-it]
+name = "wastebin"
+auth = "Allen"
+descript = "A minimal pastebin for sharing code and text snippets."
+release_note = "1. Initial release."
+important = "Requires DockerEngine from the TOS App Center."
+
+[es-es]
+name = "wastebin"
+auth = "Allen"
+descript = "A minimal pastebin for sharing code and text snippets."
+release_note = "1. Initial release."
+important = "Requires DockerEngine from the TOS App Center."
+
+[hu-hu]
+name = "wastebin"
+auth = "Allen"
+descript = "A minimal pastebin for sharing code and text snippets."
+release_note = "1. Initial release."
+important = "Requires DockerEngine from the TOS App Center."
+
+[pl-pl]
+name = "wastebin"
+auth = "Allen"
+descript = "A minimal pastebin for sharing code and text snippets."
+release_note = "1. Initial release."
+important = "Requires DockerEngine from the TOS App Center."
+
+[tr-tr]
+name = "wastebin"
+auth = "Allen"
+descript = "A minimal pastebin for sharing code and text snippets."
+release_note = "1. Initial release."
+important = "Requires DockerEngine from the TOS App Center."
+
+[ru-ru]
+name = "wastebin"
+auth = "Allen"
+descript = "A minimal pastebin for sharing code and text snippets."
+release_note = "1. Initial release."
+important = "Requires DockerEngine from the TOS App Center."
+
+[pt-pt]
+name = "wastebin"
+auth = "Allen"
+descript = "A minimal pastebin for sharing code and text snippets."
+release_note = "1. Initial release."
+important = "Requires DockerEngine from the TOS App Center."
+
+[cs-cz]
+name = "wastebin"
+auth = "Allen"
+descript = "A minimal pastebin for sharing code and text snippets."
+release_note = "1. Initial release."
+important = "Requires DockerEngine from the TOS App Center."
+
+[da-dk]
+name = "wastebin"
+auth = "Allen"
+descript = "A minimal pastebin for sharing code and text snippets."
+release_note = "1. Initial release."
+important = "Requires DockerEngine from the TOS App Center."
+
+[nl-nl]
+name = "wastebin"
+auth = "Allen"
+descript = "A minimal pastebin for sharing code and text snippets."
+release_note = "1. Initial release."
+important = "Requires DockerEngine from the TOS App Center."
+
+[nb-no]
+name = "wastebin"
+auth = "Allen"
+descript = "A minimal pastebin for sharing code and text snippets."
+release_note = "1. Initial release."
+important = "Requires DockerEngine from the TOS App Center."
+
+[sv-se]
+name = "wastebin"
+auth = "Allen"
+descript = "A minimal pastebin for sharing code and text snippets."
+release_note = "1. Initial release."
+important = "Requires DockerEngine from the TOS App Center."
+
+[el-gr]
+name = "wastebin"
+auth = "Allen"
+descript = "A minimal pastebin for sharing code and text snippets."
+release_note = "1. Initial release."
+important = "Requires DockerEngine from the TOS App Center."
+
+[ro-ro]
+name = "wastebin"
+auth = "Allen"
+descript = "A minimal pastebin for sharing code and text snippets."
+release_note = "1. Initial release."
+important = "Requires DockerEngine from the TOS App Center."
+
+[th-th]
+name = "wastebin"
+auth = "Allen"
+descript = "A minimal pastebin for sharing code and text snippets."
+release_note = "1. Initial release."
+important = "Requires DockerEngine from the TOS App Center."
+
+[vi-vn]
+name = "wastebin"
+auth = "Allen"
+descript = "A minimal pastebin for sharing code and text snippets."
+release_note = "1. Initial release."
+important = "Requires DockerEngine from the TOS App Center."
+
+[id-id]
+name = "wastebin"
+auth = "Allen"
+descript = "A minimal pastebin for sharing code and text snippets."
+release_note = "1. Initial release."
+important = "Requires DockerEngine from the TOS App Center."
+
+[ar-sa]
+name = "wastebin"
+auth = "Allen"
+descript = "A minimal pastebin for sharing code and text snippets."
+release_note = "1. Initial release."
+important = "Requires DockerEngine from the TOS App Center."
+
+[he-il]
+name = "wastebin"
+auth = "Allen"
+descript = "A minimal pastebin for sharing code and text snippets."
+release_note = "1. Initial release."
+important = "Requires DockerEngine from the TOS App Center."
